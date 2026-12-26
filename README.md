@@ -1,3 +1,10 @@
+<p align="center"><picture>
+  <source media="(max-width: 600px)" srcset="docs/header-phone.svg">
+  <img src="docs/header.svg" width="960" alt="CAMINFO. A phone shows temperature, humidity and gas, and the values change as new readings come in.">
+</picture></p>
+
+I'm not working on this anymore. The code is here as I left it.
+
 # CAMINFO
 
 The Android app (CamInfo) for [CAM](https://github.com/desmonub/CAM). It listens to `Temperature`, `Humidity` and `Gas` in a Firebase Realtime Database and shows a value for each. The screen also carries the name Anemosphere. The car from the same build is in [CED](https://github.com/desmonub/CED).
